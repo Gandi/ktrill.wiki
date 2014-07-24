@@ -76,8 +76,10 @@ Available new commands<br>
 `brctl   showmacs_nick    <bridge>                show a list of mac addrs and correspondant nick `(experimental)
 
 
-NB :
-This configuration works automatically for xen environment for other visualization environment vm interface need to be correctly flagged 
+### NB :
+This configuration works automatically for xen environment.
+<br>
+For other visualization environment vm interface need to be correctly flagged 
 <br>
 `echo 2 > /sys/class/net/<INTERFACE>/brport/trill_state`
 <br>
