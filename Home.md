@@ -64,7 +64,7 @@ Boot on compiled kernel
 `$ trilld -f $TRILLD_CONF -P 2021 -u quagga -d`
 
 ### Bridge-utils:
-Available new commands
+Available new commands<br>
 ` brctl   trill            <bridge> {on|off}       turn trill on/off`
 <br>
 `brctl   setvni           <bridge> <port> <vni>   set virtual network id`
