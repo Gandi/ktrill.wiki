@@ -1,19 +1,19 @@
 # Step 1: Get the code
 clone github repositories
-### Kernel Part:
+### Kernel part:
 `$ git clone` [https://github.com/Gandi/ktrill.git](https://github.com/Gandi/ktrill.git)
 <br>
 `$ cd ktrill`
 <br>
 `$ git checkout devel`
-### Quagga Part:
+### Quagga part:
 ` $ git clone` [https://github.com/Gandi/quagga.git](https://github.com/Gandi/quagga.git)
 <br>
 `$ cd quagga`
 <br>
 `$ git checkout dev_trill`
 
-### Bridge-utils Part:
+### Bridge-utils part:
 `$ git clone` [https://github.com/Gandi/bridge-utils.git](https://github.com/Gandi/bridge-utils.git)
 <br>
 `$ cd bridge-utils`
