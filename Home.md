@@ -87,7 +87,7 @@ or just append a vni ID  to it using
 
 
 ## Documentation 
-For more details view these can see
+For more details view these documents: 
 <br>
 [Computer Network paper ](http://www.sciencedirect.com/science/article/pii/S1389128614000851)
 <br>
