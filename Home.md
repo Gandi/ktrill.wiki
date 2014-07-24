@@ -1,5 +1,5 @@
 ## Step 1: Get the code
-clone github repositories
+Clone github repositories
 ### Kernel:
 `$ git clone` [https://github.com/Gandi/ktrill.git](https://github.com/Gandi/ktrill.git)
 <br>
@@ -28,7 +28,7 @@ Compile the kernel with these options
 `CONFIG_TRILL_VNT=y`
 
 ### Quagga:
-In order to compile the Quagga deamon, these packages are required :
+In order to compile the Quagga daemon, these packages are required :
 `libncurses5-dev libreadline-dev texlive-latex-base texlive-generic-recommended 
 libcap-dev texinfo (>= 4.7) imagemagick ghostscript groff
 autotools-dev hardening-wrapper libpcre3-dev gawk chrpath libsnmp15 
@@ -38,7 +38,7 @@ libsnmp-dev libtool`
 <br>
 `libnl3-dev or libnl-genl-3-dev or libnl-3-dev`
 <br>
-use this compile command
+Use this compile command
 <br>
 `$ cd quagga`
 <br>
@@ -77,7 +77,7 @@ Available new commands
 
 
 NB :
-This configuration works automatically for xen envirement for other virtualisation envirement vm interface need to be correctly flagged 
+This configuration works automatically for xen environment for other visualization environment vm interface need to be correctly flagged 
 <br>
 `echo 2 > /sys/class/net/<INTERFACE>/brport/trill_state`
 <br>
