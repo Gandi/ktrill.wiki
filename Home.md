@@ -14,7 +14,7 @@ clone github repositories
 `$ git checkout dev_trill`
 
 ### Bridge-utils Part:
-`$ git clone` [https://github.com/hosonno/bridge_utils](https://github.com/hosonno/bridge_utils)
+`$ git clone` [https://github.com/Gandi/bridge-utils](https://github.com/Gandi/bridge-utils)
 <br>
 `$ cd bridge-utils`
 <br>
