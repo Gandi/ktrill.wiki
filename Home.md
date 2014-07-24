@@ -1,22 +1,22 @@
 # Step 1: Get the code
 clone github repositories
 ### Kernel Part:
-`$git clone` [https://github.com/Gandi/ktrill.git](https://github.com/Gandi/ktrill.git)
+`$ git clone` [https://github.com/Gandi/ktrill.git](https://github.com/Gandi/ktrill.git)
 <br>
-`$cd ktrill`
+`$ cd ktrill`
 <br>
-`$git checkout devel`
+`$ git checkout devel`
 ### Quagga Part:
-` $git clone` [https://github.com/Gandi/quagga.git](https://github.com/Gandi/quagga.git)
+` $ git clone` [https://github.com/Gandi/quagga.git](https://github.com/Gandi/quagga.git)
 <br>
-`$cd quagga`
+`$ cd quagga`
 <br>
-`$git checkout dev_trill`
+`$ git checkout dev_trill`
 
 ### Bridge-utils Part:
-`$git clone` [https://github.com/hosonno/bridge_utils](https://github.com/hosonno/bridge_utils)
+`$ git clone` [https://github.com/hosonno/bridge_utils](https://github.com/hosonno/bridge_utils)
 <br>
-`$cd bridge-utils`
+`$ cd bridge-utils`
 <br>
 `$ git checkout trill`
 
@@ -31,15 +31,15 @@ Compile the kernel with these options
 
 ### Quagga Part:
 use this compile command
-`$cd quagga`
+`$ cd quagga`
 <br>
-`$./bootstrap.sh && ./configure --localstatedir=/var/run/quagga --enable-isisd --enable-trilld --disable-ipv6 --disable-ospfd  --disable-ospfclient --disable-ripd --disable-babeld --disable-bgpd && make && make install`
+`$ ./bootstrap.sh && ./configure --localstatedir=/var/run/quagga --enable-isisd --enable-trilld --disable-ipv6 --disable-ospfd  --disable-ospfclient --disable-ripd --disable-babeld --disable-bgpd && make && make install`
 
 ### Bridge-utils Part:
 
-`$cd bridge-utils`
+`$ cd bridge-utils`
 <br>
-`$autoconf && ./configure && make && make install`
+`$ autoconf && ./configure && make && make install`
 
 # Step 3: Use
 
