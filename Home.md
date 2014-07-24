@@ -29,13 +29,13 @@ Compile the kernel with these options
 <br>
 `CONFIG_TRILL_VNT=y`
 
-### Quagga Part:
+### Quagga part:
 use this compile command
 `$ cd quagga`
 <br>
 `$ ./bootstrap.sh && ./configure --localstatedir=/var/run/quagga --enable-isisd --enable-trilld --disable-ipv6 --disable-ospfd  --disable-ospfclient --disable-ripd --disable-babeld --disable-bgpd && make && make install`
 
-### Bridge-utils Part:
+### Bridge-utils part:
 
 `$ cd bridge-utils`
 <br>
@@ -43,10 +43,10 @@ use this compile command
 
 # Step 3: Use
 
-### Kernel Part :
+### Kernel part :
 Boot on compiled kernel
 
-### Quagga Part :
+### Quagga part :
 `ZEBRA_CONF=` [zebra.conf.sample] (https://github.com/Gandi/quagga/blob/dev_trill/zebra/zebra.conf.sample)
 <br>
 `TRILLD_CONF =` [trilld.conf.sample] (https://github.com/Gandi/quagga/blob/dev_trill/isisd/trilld.conf.sample)
@@ -55,7 +55,7 @@ Boot on compiled kernel
 <br>
 `$ trilld -f $TRILLD_CONF -P 2021 -u quagga -d`
 
-### Bridge-utils Part:
+### Bridge-utils part:
 Available new commands
 ` brctl   trill            <bridge> {on|off}       turn trill on/off`
 <br>
