@@ -79,7 +79,7 @@ Available new commands<br>
 ### NB :
 This configuration works automatically for xen environment.
 <br>
-For other visualization environment vm interface need to be correctly flagged 
+For other visualization environment vm's interface need to be correctly flagged 
 <br>
 `echo 2 > /sys/class/net/<INTERFACE>/brport/trill_state`
 <br>
