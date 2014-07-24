@@ -88,7 +88,7 @@ For more detail view these can see
 [Dot scale youtube presentation](https://www.google.fr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCIQtwIwAA&url=http%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXvQPo5gZ-F4&ei=BcLQU-a7GerZ0QXcm4HYCw&usg=AFQjCNGQj4e0hP2SB-Cp9OT8xs28QSxSng&sig2=-5EURe48GwrNYRKq6VknqA&bvm=bv.71667212,d.d2k)
 
 # Main Contributors 
-[ahmed amamou](ahmed@gandi.net)
+[Ahmed Amamou](ahmed@gandi.net)
 <br>
 [Kamel Haddadou](kamel@gandi.net)
 <br>
