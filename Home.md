@@ -51,9 +51,9 @@ Boot on compiled kernel
 <br>
 `TRILLD_CONF =` [trilld.conf.sample] (https://github.com/Gandi/quagga/blob/dev_trill/isisd/trilld.conf.sample)
 <br>
-`$zebra -f $ZEBRA_CONF -P 2121 -u quagga -d`
+`$ zebra -f $ZEBRA_CONF -P 2121 -u quagga -d`
 <br>
-`$trilld -f $TRILLD_CONF -P 2021 -u quagga -d`
+`$ trilld -f $TRILLD_CONF -P 2021 -u quagga -d`
 
 ### Bridge-utils Part:
 Available new commands
