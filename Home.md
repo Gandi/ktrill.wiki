@@ -23,6 +23,7 @@ Clone github repositories
 ## Setp 2: compile
 ### Kernel:
 Compile the kernel with these options
+<br>
 `CONFIG_TRILL=y`
 <br>
 `CONFIG_TRILL_VNT=y`
