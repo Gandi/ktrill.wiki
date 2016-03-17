@@ -78,16 +78,21 @@ Available new commands<br>
 
 
 ### NB :
-This configuration works automatically for xen environment.
+you need a correct port flag configuration:
 <br>
-For other visualization environment vm's interface need to be correctly flagged 
+4 -> access port (where native flow is expected)
 <br>
-`echo 2 > /sys/class/net/<INTERFACE>/brport/trill_state`
+8 -> trunk port  (where trill flow is expected)
 <br>
-or just append a vni ID  to it using
+example:
+<br>
+`echo 4 > /sys/class/net/veth0/brport/trill_state`
+<br>
+`echo 8 > /sys/class/net/eth0/brport/trill_state`
+<br>
+For the access port  tag is not mandatory when vni are used
 <br>
 `brctl   setvni           <bridge> <port> <vni>`
-
 
 ## Documentation 
 For more details view these documents: 
