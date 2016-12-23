@@ -43,7 +43,7 @@ Use this compile command
 <br>
 `$ cd quagga`
 <br>
-`$ ./bootstrap.sh && ./configure --localstatedir=/var/run/quagga --enable-isisd --enable-trilld --disable-ipv6 --disable-ospfd  --disable-ospfclient --disable-ripd --disable-babeld --disable-bgpd && make && make install`
+`$ ./bootstrap.sh && ./configure --localstatedir=/var/run/quagga --enable-isisd --enable-trilld --enable-trilld-monitoring --disable-ipv6 --disable-ospfd  --disable-ospfclient --disable-ripd --disable-babeld --disable-bgpd && make && make install`
 
 ### Bridge-utils:
 `$ cd bridge-utils`
